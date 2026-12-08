@@ -13,34 +13,31 @@ const allTestimonies = [
     si: "icV90GQFUl5TZwG1",
   },
   {
-    name: "Beloved Bro. Aljohn Canque",
-    desc: "Behind this testimony is a God who never gave up. Watch how the Lord moved in his life and turned what was lost into something beautiful.",
-    embedId: "MaXRd8nZHP0",
-    si: "KNBdFQOmhug2JRMI",
-  },
-  {
-    name: "Beloved Bro. Ramcey Aton",
-    desc: "His journey is a reminder that God is always at work — even when we cannot see it. This is what it looks like when Heaven moves on your behalf.",
-    embedId: "xaz742nodoI",
-    si: "KZJA-pKdZMALqNx_",
-  },
-  {
     name: "Beloved Sis. Lita Ebo",
     desc: "She encountered a God who is faithful in every season. Her story is a quiet but powerful witness to what happens when you trust Him with everything.",
     embedId: "YcTsAqGQKcw",
     si: "Rg-uOGrh_pQT2qku",
   },
   {
-    name: "Beloved Sis. Kyla Mendres",
-    desc: "God met her right where she was — and everything changed. Her testimony is a gentle reminder that no one is too small or too young for His touch.",
-    embedId: "T3k3XI6sF4c",
-    si: "PNZLA28dbMpAGF3P",
+    name: "Beloved Bro. Eduard Ducay",
+    // ⚠️ GENERAL DESCRIPTION — replace with his actual testimony description.
+    desc: "God's faithfulness shines through his story. Watch how the Lord worked in his life and brought hope, purpose, and peace along the way.",
+    embedId: "Zq7RRafX97M",
+    si: "mvTR26jzaKetEoaR",
   },
   {
-    name: "Beloved Sis. Carisma Canque",
-    desc: "In her own words, you will hear how God's love found her and held her. A story that shows His mercy is personal, real, and closer than we think.",
-    embedId: "2nQ_0yAUIyg",
-    si: "Cd64NLLRNbCi2zUN",
+    name: "Beloved Sis. Eileen Genson",
+    // ⚠️ GENERAL DESCRIPTION — replace with her actual testimony description.
+    desc: "Her testimony is a reminder that God's grace meets us in every season. Hear how the Lord has been faithful and present in her life.",
+    embedId: "VJJp8CU9j8M",
+    si: "58oodAaSdGV6sbJx",
+  },
+  {
+    name: "Beloved Bro. Ricwarren Cornelio",
+    // ⚠️ GENERAL DESCRIPTION — replace with his actual testimony description.
+    desc: "A story of a God who is near and always at work. Hear how the Lord touched his life and strengthened his faith.",
+    embedId: "XdvqhxxgQlg",
+    si: "AQBoHfq3C2lmshXi",
   },
 ];
 

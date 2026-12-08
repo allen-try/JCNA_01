@@ -1,5 +1,7 @@
 "use client";
 
+import Link from "next/link";
+
 interface Props {
   onNavigate: (id: string) => void;
 }
@@ -14,7 +16,7 @@ const PreachingPanel = ({ onNavigate }: Props) => {
         style={{ border: "1px solid #6AAD4F", aspectRatio: "16/9" }}
       >
         <iframe
-          src="https://www.youtube.com/embed/p3LQ91OYZjw?si=lXKM7uPWbsOPc82i"
+          src="https://www.youtube.com/embed/ksdPU8YUBJA?si=fXLTCR33VnQljofB"
           className="w-full h-full"
           style={{ border: "none", display: "block" }}
           title="Preaching Service — JCNA Ministry"
@@ -35,12 +37,33 @@ const PreachingPanel = ({ onNavigate }: Props) => {
         </p>
 
         <p
-          className="font-cormorant italic text-center lg:text-left"
+          className="font-cormorant italic text-center lg:text-left mb-8"
           style={{ fontSize: "clamp(14px, 2.8vw, 17px)", color: "#D4A017", lineHeight: 1.75 }}
         >
           "All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness: That the man of God may be perfect, throughly furnished unto all good works."{" "}
           <span style={{ fontStyle: "normal", fontWeight: 600, color: "#2D5016" }}>— 2 Timothy 3:16–17</span>
         </p>
+
+        <div className="flex justify-center lg:justify-start">
+          <Link
+            href="/preaching"
+            className="font-dm inline-flex items-center gap-2"
+            style={{
+              fontSize: "clamp(12px, 2.5vw, 14px)",
+              color: "#2D5016",
+              textDecoration: "none",
+              borderBottom: "1px solid #C5D09B",
+              paddingBottom: "2px",
+              letterSpacing: "0.08em",
+              transition: "color 200ms ease, border-color 200ms ease",
+            }}
+          >
+            See more Preaching
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </Link>
+        </div>
 
       </div>
 

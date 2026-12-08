@@ -18,7 +18,7 @@ const JoyfulContent = () => (
       style={{ border: "1px solid #6AAD4F", aspectRatio: "16/9" }}
     >
       <iframe
-        src="https://www.youtube.com/embed/VAstQmugNP4?si=-mpSHoR0nc8kGVDr"
+        src="https://www.youtube.com/embed/MQvQc-OPSI8?si=oLCKOV9RsDrmWMUr"
         className="w-full h-full"
         style={{ border: "none", display: "block" }}
         title="Joyful Worship Video"
@@ -59,7 +59,7 @@ const SolemnContent = () => (
       style={{ border: "1px solid #6AAD4F", aspectRatio: "16/9" }}
     >
       <iframe
-        src="https://www.youtube.com/embed/wIoWbOO636s?si=9o9Q6BhCdUX6M-bU"
+        src="https://www.youtube.com/embed/gr6f2SzZDoE?si=ZcydgPoSUzRicbR-"
         className="w-full h-full"
         style={{ border: "none", display: "block" }}
         title="Solemn Worship Video"

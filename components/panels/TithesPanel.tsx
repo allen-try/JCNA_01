@@ -14,7 +14,7 @@ const TithesPanel = ({ onNavigate }: Props) => {
         style={{ border: "1px solid #6AAD4F", aspectRatio: "16/9" }}
       >
         <iframe
-          src="https://www.youtube.com/embed/a95xvd29bhg?si=B6KDBflwEuUP1R3q"
+          src="https://www.youtube.com/embed/-ldiZP4tGps?si=OnomAx5hQE4PT0dQ"
           className="w-full h-full"
           style={{ border: "none", display: "block" }}
           title="Tithes Love and Offering Video"
